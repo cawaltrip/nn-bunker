@@ -9,7 +9,7 @@ Game: Nuclear Nightmare V8.3.8 (build 27470737). Needs Nucleus 0.57.0 or later.
 ### Changed
 
 - New id `cawaltrip.nn-bunker` (it was `nuclearnightmare-community.bunker`), released from `cawaltrip/nn-bunker`. For players: this counts as a new mod. Uninstall the old Bunker and restart the game before you install this one.
-- Rebuilt for V8.3.8 and Nucleus 0.57 (pak SHA-256 1ed694b309a788ae..., map workspace bunker repo af28e04). For players: Bunker loads again on the current game version, and you start on the ground.
+- Rebuilt for V8.3.8 and Nucleus 0.57 (pak SHA-256 e2df7a9511f7c27a..., map workspace bunker repo 5db2aeb). For players: Bunker loads again on the current game version, and you start on the ground.
 - The test weapons stay: the shotguns and buckshot placed for testing are still on the map.
 
 ### Added
